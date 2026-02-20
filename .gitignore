@@ -1,0 +1,14 @@
+# Windows artifacts
+NUL
+Thumbs.db
+~$*.xlsm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Session notes (local only)
+SESSION_*.md
